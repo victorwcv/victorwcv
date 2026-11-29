@@ -1,5 +1,5 @@
 <h1 align="center">Hi there 👋, I'm Victor Ccanchi</h1>
-<h3 align="center"> Web App Developer / Frontend 🌟</h3>
+<h3 align="center"> Software Engineer / Frontend 🌟</h3>
 
 <p align="center">
   <img src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="pc-guy" width="350px" />
